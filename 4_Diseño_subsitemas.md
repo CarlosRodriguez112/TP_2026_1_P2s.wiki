@@ -13,4 +13,4 @@ El sistema se divide en 4 Modelos y 4 subsistemas
 
 
 ## Servicio
-> * Servicio: Asignacion de rutinas
+> * Servicio: Asignación de rutinas
