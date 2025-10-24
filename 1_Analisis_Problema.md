@@ -1,4 +1,4 @@
-* Contexto
+## Contexto
 Un gimnasio necesita un sistema para registros de usuarios, entrenadores y rutinas.
 
 ## Actores principales:
