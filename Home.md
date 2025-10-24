@@ -4,4 +4,4 @@ Un gimnasio desea un sistema que permita registrar a sus usuarios, crear rutinas
 
 
 ** Contenido de la documentación **
-1. [Análisis problema] (https://github.com/CarlosRodriguez112/TP_2026_1_P2s/wiki/1_Analisis_Problema)
+1. [Análisis problema](https://github.com/CarlosRodriguez112/TP_2026_1_P2s/wiki/1_Analisis_Problema)
