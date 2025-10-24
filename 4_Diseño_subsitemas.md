@@ -1,4 +1,4 @@
-El sistema se divide en 4 Modelos y 4 susbsistemas
+El sistema se divide en 4 Modelos y 4 subsistemas
 
 ## Modelos
 > * Modelo usuario
@@ -8,4 +8,9 @@ El sistema se divide en 4 Modelos y 4 susbsistemas
 
 ## Gestores
 > * Subsistema 1: Gestión de usuarios
-> * Subsistema 1: Gestión de usuarios
+> * Subsistema 2: Gestión de entrenadores
+> * Subsistema 3: Gestión de rutinas
+
+
+## Servicio
+> * Servicio: Asignacion de rutinas
