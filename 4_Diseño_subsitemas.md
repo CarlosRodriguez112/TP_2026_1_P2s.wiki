@@ -14,3 +14,8 @@ El sistema se divide en 4 Modelos y 4 subsistemas
 
 ## Servicio
 > * Servicio: Asignación de rutinas
+
+## Diagrama de secuencia
+![Secuencia](https://github.com/user-attachments/assets/55a40cd4-6d23-4eef-8460-b5c066f922c1)
+
+## Diagrama de clases
