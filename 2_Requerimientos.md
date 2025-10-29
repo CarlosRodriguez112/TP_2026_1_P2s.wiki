@@ -25,35 +25,4 @@
 * Debe incluir pruebas unitarias para los casos principales.
 
 ## Entradas y salidas
-Elemento Entradas esperadas Salidas esperadas
-Usuario Nombre, edad, objetivo Asignación de rutina, Objeto
-
-Usuario
-
-Ejercicio Nombre, repeticiones, series,
-
-descanso Objeto ejercicio
-
-Rutina Nombre, duración, lista de
-
-ejercicios
-
-Agregar Ejercicios, Obtener Lista
-de Ejercicios
-
-Entrenador Nombre, especialidad
-
-Crear Lista de usuarios asignados,
-Obtener Lista de Usuarios
-Asignados
-
-Sistema
-
-Comandos del administrador
-(registro de usuarios, registro de
-entrenadores, asignación de
-rutinas, asignación de
-entrenadores, búsqueda de
-usuarios, entrenadores y rutinas)
-
-Mensajes de éxito y reportes por
+<img width="825" height="422" alt="image" src="https://github.com/user-attachments/assets/21e5db65-a43b-4930-9d13-8fa8554e5c7e" />
