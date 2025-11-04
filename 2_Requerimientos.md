@@ -25,4 +25,4 @@
 * Debe incluir pruebas unitarias para los casos principales.
 
 ## Entradas y salidas
-<img width="825" height="422" alt="image" src="https://github.com/user-attachments/assets/21e5db65-a43b-4930-9d13-8fa8554e5c7e" />
+<img width="674" height="405" alt="image" src="https://github.com/user-attachments/assets/8ec5ccdf-7391-4b90-b464-c2c191339d71" />
